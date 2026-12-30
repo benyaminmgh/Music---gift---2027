@@ -1,0 +1,9 @@
+{
+  "version": 1,
+  "storage": {
+    "provider": "cloudflare-r2",
+    "baseUrl": "",
+    "note": "Set the public audio delivery base URL after the R2 bucket and custom domain are configured."
+  },
+  "people": []
+}

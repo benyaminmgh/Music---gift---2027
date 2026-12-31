@@ -4,10 +4,14 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#101014">
-  <meta name="description" content="A personal music gift for the people who make every year memorable.">
-  <title>Music Gift 2027</title>
+  <meta name="description" content="Music Gift 2027 — a personal soundtrack selected by the people who made this year special.">
+  <meta property="og:title" content="Music Gift 2027 | MG27">
+  <meta property="og:description" content="Same team. Different songs. A special gift.">
+  <meta property="og:image" content="https://elbtzqqawsxlrrgbkdyf.supabase.co/storage/v1/object/public/mg27-music/site-assets/mg27-cover.jpg">
+  <title>Music Gift 2027 | MG27</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preload" as="image" href="https://elbtzqqawsxlrrgbkdyf.supabase.co/storage/v1/object/public/mg27-music/site-assets/mg27-cover.jpg">
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="./styles.css">
   <script src="./app.js" defer></script>
@@ -21,9 +25,20 @@
       <span class="top-note"><span class="status-dot"></span> A little soundtrack for a new year</span>
     </header>
 
+    <section class="cover-hero" aria-label="Music Gift 2027 cover">
+      <img
+        class="cover-image"
+        src="https://elbtzqqawsxlrrgbkdyf.supabase.co/storage/v1/object/public/mg27-music/site-assets/mg27-cover.jpg"
+        alt="Music Gift 2027 — headphones, a wrapped gift, music notes and the MG27 mark"
+        width="800"
+        height="533"
+        fetchpriority="high"
+      >
+    </section>
+
     <section class="hero">
       <p class="eyebrow">THE YEAR IN SONG</p>
-      <h1>Every person has<br><em>a soundtrack.</em></h1>
+      <h1>A little music,<br><em>just for you.</em></h1>
       <p class="intro">A collection of songs chosen by the people who made this year special. Find a name, press play, and enjoy the moment.</p>
     </section>
 
@@ -60,7 +75,7 @@
     </section>
 
     <footer class="footer">
-      <span> MUSIC GIFT · 2027</span>
+      <span>MUSIC GIFT · 2027</span>
       <span>Made to be heard, remembered, and shared.</span>
     </footer>
   </main>

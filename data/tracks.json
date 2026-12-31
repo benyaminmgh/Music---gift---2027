@@ -295,13 +295,7 @@
     {
       "slug": "ali",
       "name": "Ali",
-      "tracks": [
-        {
-          "title": "Emtehan",
-          "artist": "Artist not confirmed",
-          "audioUrl": "https://elbtzqqawsxlrrgbkdyf.supabase.co/storage/v1/object/public/mg27-music/Ali/03%20-%20Emtehan.mp3"
-        }
-      ]
+      "tracks": []
     },
     {
       "slug": "ali-asadi",

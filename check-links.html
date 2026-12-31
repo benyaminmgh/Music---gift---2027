@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>MG27 | Link checker</title>
+  <style>
+    body{font-family:system-ui,sans-serif;max-width:980px;margin:32px auto;padding:0 16px;background:#f7f7f7;color:#222}
+    h1{font-size:24px}.muted{color:#666}.summary{display:flex;gap:12px;flex-wrap:wrap;margin:20px 0}
+    .pill{background:white;border:1px solid #ddd;border-radius:10px;padding:10px 14px}
+    table{width:100%;border-collapse:collapse;background:white}th,td{text-align:right;padding:10px;border-bottom:1px solid #eee}
+    th{background:#eee}.ok{color:#087a38}.bad{color:#b42318}.warn{color:#9a6700}
+    button{padding:10px 16px;border:0;border-radius:8px;background:#222;color:white;font-size:15px;cursor:pointer}
+    a{color:inherit}.person{background:white;padding:14px;border:1px solid #ddd;border-radius:12px;margin:14px 0}
+    .small{font-size:13px;overflow-wrap:anywhere}
+  </style>
+</head>
+<body>
+  <h1>بررسی لینک‌های صوتی MG27</h1>
+  <p class="muted">این صفحه فقط دسترسی لینک‌ها را بررسی می‌کند؛ هیچ آهنگی را کامل دانلود یا پخش نمی‌کند.</p>
+  <button id="run">شروع بررسی همه لینک‌ها</button>
+  <div id="summary" class="summary"></div>
+  <div id="results"></div>
+  <script>
+    const button=document.getElementById('run');
+    const summary=document.getElementById('summary');
+    const results=document.getElementById('results');
+    const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+    button.addEventListener('click',async()=>{
+      button.disabled=true;button.textContent='در حال بررسی...';
+      summary.innerHTML='';results.innerHTML='';
+      try{
+        const response=await fetch('./data/tracks.json',{cache:'no-store'});
+        if(!response.ok) throw new Error('خواندن tracks.json ناموفق بود: HTTP '+response.status);
+        const manifest=await response.json();
+        let total=0,ok=0,missing=0,errors=0,empty=0;
+        for(const person of manifest.people||[]){
+          const rows=[];
+          for(const track of person.tracks||[]){
+            total++;
+            if(!track.audioUrl){empty++;rows.push({track,status:'آدرس ثبت نشده',kind:'warn'});continue;}
+            try{
+              const r=await fetch(track.audioUrl,{method:'HEAD',cache:'no-store'});
+              if(r.ok){ok++;rows.push({track,status:'سالم · HTTP '+r.status,kind:'ok'});}
+              else if(r.status===404){missing++;rows.push({track,status:'فایل پیدا نشد · HTTP 404',kind:'bad'});}
+              else{errors++;rows.push({track,status:'پاسخ سرور · HTTP '+r.status,kind:'warn'});}
+            }catch(e){errors++;rows.push({track,status:'خطای شبکه یا CORS؛ نیازمند بررسی دستی',kind:'warn'});}
+          }
+          const section=document.createElement('section');section.className='person';
+          section.innerHTML='<h3>'+esc(person.name)+'</h3><table><thead><tr><th>آهنگ</th><th>نتیجه</th><th>لینک</th></tr></thead><tbody>'+
+            rows.map(x=>'<tr><td>'+esc(x.track.title)+' — '+esc(x.track.artist)+'</td><td class="'+x.kind+'">'+esc(x.status)+'</td><td class="small">'+(x.track.audioUrl?'<a href="'+esc(x.track.audioUrl)+'" target="_blank" rel="noopener">باز کردن</a>':'—')+'</td></tr>').join('')+
+            '</tbody></table>';
+          results.appendChild(section);
+        }
+        summary.innerHTML=
+          '<div class="pill">کل ترک‌ها: <b>'+total+'</b></div>'+
+          '<div class="pill ok">لینک سالم: <b>'+ok+'</b></div>'+
+          '<div class="pill bad">404: <b>'+missing+'</b></div>'+
+          '<div class="pill warn">خطا/نیازمند بررسی: <b>'+errors+'</b></div>'+
+          '<div class="pill warn">آدرس خالی: <b>'+empty+'</b></div>';
+      }catch(e){summary.textContent=e.message;}
+      button.disabled=false;button.textContent='اجرای دوباره بررسی';
+    });
+  </script>
+</body>
+</html>

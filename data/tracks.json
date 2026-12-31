@@ -1,9 +1,287 @@
 {
-  "version": 1,
+  "version": 2,
   "storage": {
-    "provider": "cloudflare-r2",
-    "baseUrl": "",
-    "note": "Set the public audio delivery base URL after the R2 bucket and custom domain are configured."
+    "provider": "supabase-storage",
+    "projectUrl": "https://elbtzqqawsxlrrgbkdyf.supabase.co",
+    "bucket": "mg27-music",
+    "publicBaseUrl": "https://elbtzqqawsxlrrgbkdyf.supabase.co/storage/v1/object/public/mg27-music",
+    "note": "Audio paths will be filled after verifying the exact uploaded object filenames."
   },
-  "people": []
+  "people": [
+    {
+      "slug": "hamid",
+      "name": "Hamid",
+      "tracks": [
+        {
+          "title": "Alaki Shamdoni",
+          "artist": "Siavash Ghomeishi",
+          "audioUrl": ""
+        },
+        {
+          "title": "Atre Gol Yas",
+          "artist": "Shadmehr",
+          "audioUrl": ""
+        }
+      ]
+    },
+    {
+      "slug": "shiva",
+      "name": "Shiva",
+      "tracks": [
+        {
+          "title": "Believer",
+          "artist": "Imagine Dragons",
+          "audioUrl": ""
+        },
+        {
+          "title": "Freed from Desire",
+          "artist": "Gala",
+          "audioUrl": ""
+        }
+      ]
+    },
+    {
+      "slug": "arin",
+      "name": "Arin",
+      "tracks": [
+        {
+          "title": "Nothing Else Matters",
+          "artist": "Metallica",
+          "audioUrl": ""
+        },
+        {
+          "title": "High Hopes",
+          "artist": "Pink Floyd",
+          "audioUrl": ""
+        }
+      ]
+    },
+    {
+      "slug": "mr-hamidi",
+      "name": "Mr Hamidi",
+      "tracks": [
+        {
+          "title": "Zendegi",
+          "artist": "Hayedeh",
+          "audioUrl": ""
+        }
+      ]
+    },
+    {
+      "slug": "vehans",
+      "name": "Vehans",
+      "tracks": [
+        {
+          "title": "Kharchang ha",
+          "artist": "Habib",
+          "audioUrl": ""
+        }
+      ]
+    },
+    {
+      "slug": "felor",
+      "name": "Felor",
+      "tracks": [
+        {
+          "title": "Te Haz dikim",
+          "artist": "Hiva",
+          "audioUrl": ""
+        }
+      ]
+    },
+    {
+      "slug": "arash",
+      "name": "Arash",
+      "tracks": [
+        {
+          "title": "Del bede",
+          "artist": "Mehyad",
+          "audioUrl": ""
+        },
+        {
+          "title": "Az yadet miram",
+          "artist": "Mehyad",
+          "audioUrl": ""
+        }
+      ]
+    },
+    {
+      "slug": "shadi",
+      "name": "Shadi",
+      "tracks": [
+        {
+          "title": "Joaquim",
+          "artist": "Oscar & the Wolf",
+          "audioUrl": ""
+        },
+        {
+          "title": "No Love",
+          "artist": "Eminem & Lil Wayne",
+          "audioUrl": ""
+        },
+        {
+          "title": "Believer",
+          "artist": "Imagine Dragons",
+          "audioUrl": ""
+        },
+        {
+          "title": "Aghaghi",
+          "artist": "Ebi",
+          "audioUrl": ""
+        },
+        {
+          "title": "Wherever I May Roam",
+          "artist": "Metallica",
+          "audioUrl": ""
+        }
+      ]
+    },
+    {
+      "slug": "saeideh",
+      "name": "Saeideh",
+      "tracks": [
+        {
+          "title": "Babylon",
+          "artist": "Thomas Azier",
+          "audioUrl": ""
+        },
+        {
+          "title": "To baron ke rafti",
+          "artist": "Siavash Ghomeishi",
+          "audioUrl": ""
+        }
+      ]
+    },
+    {
+      "slug": "sepideh",
+      "name": "Sepideh",
+      "tracks": [
+        {
+          "title": "Shenidam",
+          "artist": "Samilone",
+          "audioUrl": ""
+        },
+        {
+          "title": "Peida nakardam",
+          "artist": "Behzad Leito",
+          "audioUrl": ""
+        },
+        {
+          "title": "Fereshteye bad",
+          "artist": "Isam",
+          "audioUrl": ""
+        },
+        {
+          "title": "Khooneye man",
+          "artist": "Koorosh & Arta",
+          "audioUrl": ""
+        },
+        {
+          "title": "Full moon",
+          "artist": "Arta & Koorosh",
+          "audioUrl": ""
+        },
+        {
+          "title": "Hold me again (Dystori remix)",
+          "artist": "Avaion",
+          "audioUrl": ""
+        },
+        {
+          "title": "Highway",
+          "artist": "Behzad Leito",
+          "audioUrl": ""
+        },
+        {
+          "title": "Another Love",
+          "artist": "Tom Odell",
+          "audioUrl": ""
+        },
+        {
+          "title": "Zemestoon",
+          "artist": "Hooman",
+          "audioUrl": ""
+        },
+        {
+          "title": "Berim baham",
+          "artist": "Khalse & Hooman",
+          "audioUrl": ""
+        },
+        {
+          "title": "Maahrokh",
+          "artist": "Gdal & Mahta",
+          "audioUrl": ""
+        },
+        {
+          "title": "Montazer boodan",
+          "artist": "Zedbazi",
+          "audioUrl": ""
+        },
+        {
+          "title": "Panjereh",
+          "artist": "Moein",
+          "audioUrl": ""
+        },
+        {
+          "title": "Soghati",
+          "artist": "Hayedeh",
+          "audioUrl": ""
+        }
+      ]
+    },
+    {
+      "slug": "rezvan",
+      "name": "Rezvan",
+      "tracks": [
+        {
+          "title": "Lahzehe ha",
+          "artist": "Moein",
+          "audioUrl": ""
+        }
+      ]
+    },
+    {
+      "slug": "samin",
+      "name": "Samin",
+      "tracks": [
+        {
+          "title": "Iran",
+          "artist": "Salar Aghili",
+          "audioUrl": ""
+        }
+      ]
+    },
+    {
+      "slug": "alireza",
+      "name": "Alireza",
+      "tracks": [
+        {
+          "title": "The Revenant Main Theme Atmospheric",
+          "artist": "",
+          "audioUrl": ""
+        }
+      ]
+    },
+    {
+      "slug": "atefeh",
+      "name": "Atefeh",
+      "tracks": [
+        {
+          "title": "Jazireh",
+          "artist": "Siavash Ghomeishi",
+          "audioUrl": ""
+        }
+      ]
+    },
+    {
+      "slug": "ali",
+      "name": "Ali",
+      "tracks": [
+        {
+          "title": "Shayad agar bodi kenaram",
+          "artist": "Mahasti",
+          "audioUrl": ""
+        }
+      ]
+    }
+  ]
 }

@@ -13,13 +13,23 @@
       "name": "Hamid",
       "tracks": [
         {
-          "title": "Alaki Shamdoni",
+          "title": "Alaki",
           "artist": "Siavash Ghomeishi",
           "audioUrl": ""
         },
         {
-          "title": "Atre Gol Yas",
-          "artist": "Shadmehr",
+          "title": "Shamdooni",
+          "artist": "Saman",
+          "audioUrl": ""
+        },
+        {
+          "title": "Gole Yas",
+          "artist": "Shadmehr Aghili",
+          "audioUrl": ""
+        },
+        {
+          "title": "Chini Band Zan",
+          "artist": "Darvish Javidan",
           "audioUrl": ""
         }
       ]

@@ -293,20 +293,34 @@
       ]
     },
     {
+      "slug": "ali",
+      "name": "Ali",
+      "tracks": [
+        {
+          "title": "Emtehan",
+          "artist": "Artist not confirmed",
+          "audioUrl": "https://elbtzqqawsxlrrgbkdyf.supabase.co/storage/v1/object/public/mg27-music/Ali/03%20-%20Emtehan.mp3"
+        }
+      ]
+    },
+    {
       "slug": "ali-asadi",
       "name": "Ali Asadi",
       "tracks": [
         {
           "title": "Soghati",
-          "artist": "Hayedeh"
+          "artist": "Hayedeh",
+          "audioUrl": "https://elbtzqqawsxlrrgbkdyf.supabase.co/storage/v1/object/public/mg27-music/Ali%20asadi/6.Soghati.mp3"
         },
         {
           "title": "Del Divone",
-          "artist": "Hayedeh"
+          "artist": "Hayedeh",
+          "audioUrl": "https://elbtzqqawsxlrrgbkdyf.supabase.co/storage/v1/object/public/mg27-music/Ali%20asadi/5.Dele%20Divooneh.mp3"
         },
         {
           "title": "Shogh Nafas",
-          "artist": "Soroush"
+          "artist": "Soroush",
+          "audioUrl": "https://elbtzqqawsxlrrgbkdyf.supabase.co/storage/v1/object/public/mg27-music/Ali%20asadi/Soroush%20Shoghe%20Nafas%20(320).mp3"
         }
       ]
     }

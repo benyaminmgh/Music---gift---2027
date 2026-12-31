@@ -1,11 +1,11 @@
 {
-  "version": 2,
+  "version": 3,
   "storage": {
     "provider": "supabase-storage",
     "projectUrl": "https://elbtzqqawsxlrrgbkdyf.supabase.co",
     "bucket": "mg27-music",
-    "publicBaseUrl": "https://elbtzqqawsxlrrgbkdyf.supabase.co/storage/v1/object/public/mg27-music",
-    "note": "Audio paths will be filled after verifying the exact uploaded object filenames."
+    "publicBaseUrl": "https://elbtzqqawsxlrrgbkdyf.supabase.co/storage/v1/object/public/mg27-music/",
+    "note": "Verified filenames are connected. Empty audioUrl values are intentionally left for files whose exact object path is not yet confirmed."
   },
   "people": [
     {
@@ -15,22 +15,22 @@
         {
           "title": "Alaki",
           "artist": "Siavash Ghomeishi",
-          "audioUrl": ""
+          "audioUrl": "https://elbtzqqawsxlrrgbkdyf.supabase.co/storage/v1/object/public/mg27-music/Hamid/Siavash%20Ghomayshi%20-%20Aleki.mp3"
         },
         {
           "title": "Shamdooni",
           "artist": "Saman",
-          "audioUrl": ""
+          "audioUrl": "https://elbtzqqawsxlrrgbkdyf.supabase.co/storage/v1/object/public/mg27-music/Hamid/saman_shamdooni.mp3"
         },
         {
           "title": "Gole Yas",
           "artist": "Shadmehr Aghili",
-          "audioUrl": ""
+          "audioUrl": "https://elbtzqqawsxlrrgbkdyf.supabase.co/storage/v1/object/public/mg27-music/Hamid/Shadmehr%20Aghili-Gole%20Yas%20-musicdel.ir.mp3"
         },
         {
           "title": "Chini Band Zan",
           "artist": "Darvish Javidan",
-          "audioUrl": ""
+          "audioUrl": "https://elbtzqqawsxlrrgbkdyf.supabase.co/storage/v1/object/public/mg27-music/Hamid/darvish_javidan_chini_band_zan.mp3"
         }
       ]
     },
@@ -41,12 +41,17 @@
         {
           "title": "Believer",
           "artist": "Imagine Dragons",
-          "audioUrl": ""
+          "audioUrl": "https://elbtzqqawsxlrrgbkdyf.supabase.co/storage/v1/object/public/mg27-music/Shiva/imagine%20dragon%20-%20believer%20(320).mp3"
         },
         {
           "title": "Freed from Desire",
           "artist": "Gala",
-          "audioUrl": ""
+          "audioUrl": "https://elbtzqqawsxlrrgbkdyf.supabase.co/storage/v1/object/public/mg27-music/Shiva/671ea07640e13-freed-from-desire-gala(320).mp3"
+        },
+        {
+          "title": "Freed from Desire (Remix)",
+          "artist": "Drenchill feat. Indiiana",
+          "audioUrl": "https://elbtzqqawsxlrrgbkdyf.supabase.co/storage/v1/object/public/mg27-music/Shiva/Drenchill%20Feat.%20Indiiana%20-%20Freed%20From%20Desire%20Remix%20by%20DeejayPetya%20SoundLoader.org.mp3"
         }
       ]
     },
@@ -57,12 +62,12 @@
         {
           "title": "Nothing Else Matters",
           "artist": "Metallica",
-          "audioUrl": ""
+          "audioUrl": "https://elbtzqqawsxlrrgbkdyf.supabase.co/storage/v1/object/public/mg27-music/Arin/Metallica%20-%20Nothing%20Else%20Matters%20Musics-Fa.mp3"
         },
         {
           "title": "High Hopes",
           "artist": "Pink Floyd",
-          "audioUrl": ""
+          "audioUrl": "https://elbtzqqawsxlrrgbkdyf.supabase.co/storage/v1/object/public/mg27-music/Arin/High%20Hopes(joyamusic).mp3"
         }
       ]
     },
@@ -73,7 +78,7 @@
         {
           "title": "Zendegi",
           "artist": "Hayedeh",
-          "audioUrl": ""
+          "audioUrl": "https://elbtzqqawsxlrrgbkdyf.supabase.co/storage/v1/object/public/mg27-music/Mr Hamidi/1.Zendegi.mp3"
         }
       ]
     },
@@ -93,9 +98,9 @@
       "name": "Felor",
       "tracks": [
         {
-          "title": "Te Haz dikim",
+          "title": "Te Haz Dikim",
           "artist": "Hiva",
-          "audioUrl": ""
+          "audioUrl": "https://elbtzqqawsxlrrgbkdyf.supabase.co/storage/v1/object/public/mg27-music/Felor/TeHez%20Dikim.mp3"
         }
       ]
     },
@@ -104,14 +109,14 @@
       "name": "Arash",
       "tracks": [
         {
-          "title": "Del bede",
+          "title": "Del Bede",
           "artist": "Mehyad",
-          "audioUrl": ""
+          "audioUrl": "https://elbtzqqawsxlrrgbkdyf.supabase.co/storage/v1/object/public/mg27-music/Arash/hs-Mehyad-Del-Bede.mp3"
         },
         {
-          "title": "Az yadet miram",
+          "title": "Az Yadet Miram",
           "artist": "Mehyad",
-          "audioUrl": ""
+          "audioUrl": "https://elbtzqqawsxlrrgbkdyf.supabase.co/storage/v1/object/public/mg27-music/Arash/hs-Mehyad-Az-Yadet-Miram.mp3"
         }
       ]
     },
@@ -122,27 +127,27 @@
         {
           "title": "Joaquim",
           "artist": "Oscar & the Wolf",
-          "audioUrl": ""
+          "audioUrl": "https://elbtzqqawsxlrrgbkdyf.supabase.co/storage/v1/object/public/mg27-music/Shadi/Oscar%20and%20the%20Wolf%20-%20Joaquim.mp3"
         },
         {
           "title": "No Love",
           "artist": "Eminem & Lil Wayne",
-          "audioUrl": ""
+          "audioUrl": "https://elbtzqqawsxlrrgbkdyf.supabase.co/storage/v1/object/public/mg27-music/Shadi/eminem_no_love.mp3"
         },
         {
           "title": "Believer",
           "artist": "Imagine Dragons",
-          "audioUrl": ""
+          "audioUrl": "https://elbtzqqawsxlrrgbkdyf.supabase.co/storage/v1/object/public/mg27-music/Shadi/imagine%20dragon%20-%20believer%20(320).mp3"
         },
         {
           "title": "Aghaghi",
           "artist": "Ebi",
-          "audioUrl": ""
+          "audioUrl": "https://elbtzqqawsxlrrgbkdyf.supabase.co/storage/v1/object/public/mg27-music/Shadi/Ebi%20-%20Aghaghi.mp3"
         },
         {
           "title": "Wherever I May Roam",
           "artist": "Metallica",
-          "audioUrl": ""
+          "audioUrl": "https://elbtzqqawsxlrrgbkdyf.supabase.co/storage/v1/object/public/mg27-music/Shadi/Metallica-Wherever-I-May-Roam-dibamusics.com-320.mp3"
         }
       ]
     },
@@ -153,12 +158,12 @@
         {
           "title": "Babylon",
           "artist": "Thomas Azier",
-          "audioUrl": ""
+          "audioUrl": "https://elbtzqqawsxlrrgbkdyf.supabase.co/storage/v1/object/public/mg27-music/Saeideh/10_thomas_azier_-_babylon_qgbd.mp3"
         },
         {
-          "title": "To baron ke rafti",
+          "title": "To Baroon Ke Rafti",
           "artist": "Siavash Ghomeishi",
-          "audioUrl": ""
+          "audioUrl": "https://elbtzqqawsxlrrgbkdyf.supabase.co/storage/v1/object/public/mg27-music/Saeideh/Siavash%20Ghomeyshi%20-%20Too%20Baroon%20Ke%20Rafti%20(320).mp3"
         }
       ]
     },
@@ -168,43 +173,43 @@
       "tracks": [
         {
           "title": "Shenidam",
-          "artist": "Samilone",
-          "audioUrl": ""
+          "artist": "SamiLone",
+          "audioUrl": "https://elbtzqqawsxlrrgbkdyf.supabase.co/storage/v1/object/public/mg27-music/Sepideh/SamiLone%20-%20Shenidam%20(320).mp3"
         },
         {
-          "title": "Peida nakardam",
+          "title": "Peida Nakardam",
           "artist": "Behzad Leito",
-          "audioUrl": ""
+          "audioUrl": "https://elbtzqqawsxlrrgbkdyf.supabase.co/storage/v1/object/public/mg27-music/Sepideh/Behzad%20Leito%20-%20Peida%20Nakardam.mp3"
         },
         {
-          "title": "Fereshteye bad",
+          "title": "Fereshteye Bad",
           "artist": "Isam",
-          "audioUrl": ""
+          "audioUrl": "https://elbtzqqawsxlrrgbkdyf.supabase.co/storage/v1/object/public/mg27-music/Sepideh/Isam%20-%20Fereshteye%20Bad.mp3"
         },
         {
-          "title": "Khooneye man",
+          "title": "Khooneye Man",
           "artist": "Koorosh & Arta",
-          "audioUrl": ""
+          "audioUrl": "https://elbtzqqawsxlrrgbkdyf.supabase.co/storage/v1/object/public/mg27-music/Sepideh/1781697416_Koorosh20x20Arta20-20Khooneye20Man.mp3"
         },
         {
-          "title": "Full moon",
+          "title": "Full Moon",
           "artist": "Arta & Koorosh",
-          "audioUrl": ""
+          "audioUrl": "https://elbtzqqawsxlrrgbkdyf.supabase.co/storage/v1/object/public/mg27-music/Sepideh/Arta%20x%20Koorosh%20-%20Full%20Moon.mp3"
         },
         {
-          "title": "Hold me again (Dystori remix)",
+          "title": "Hold Me Again (Dystori Remix)",
           "artist": "Avaion",
-          "audioUrl": ""
+          "audioUrl": "https://elbtzqqawsxlrrgbkdyf.supabase.co/storage/v1/object/public/mg27-music/Sepideh/Avaion%20-%20Hold%20Me%20Again%20(Dystori%20Remix)%20-%20Dystori%20-%20SoundLoader.org.mp3"
         },
         {
           "title": "Highway",
           "artist": "Behzad Leito",
-          "audioUrl": ""
+          "audioUrl": "https://elbtzqqawsxlrrgbkdyf.supabase.co/storage/v1/object/public/mg27-music/Sepideh/Behzad%20Leito%20Ft%20Arown%20Ft%20Arman%20Miladi%20-%20Highway.mp3"
         },
         {
           "title": "Another Love",
           "artist": "Tom Odell",
-          "audioUrl": ""
+          "audioUrl": "https://elbtzqqawsxlrrgbkdyf.supabase.co/storage/v1/object/public/mg27-music/Sepideh/another%20love%20(320).mp3"
         },
         {
           "title": "Zemestoon",
@@ -212,29 +217,34 @@
           "audioUrl": ""
         },
         {
-          "title": "Berim baham",
+          "title": "Berim Baham",
           "artist": "Khalse & Hooman",
-          "audioUrl": ""
+          "audioUrl": "https://elbtzqqawsxlrrgbkdyf.supabase.co/storage/v1/object/public/mg27-music/Sepideh/Khalse%20-%20Berim%20Baham%20(Ft.%20Hoomaan).mp3"
         },
         {
           "title": "Maahrokh",
-          "artist": "Gdal & Mahta",
-          "audioUrl": ""
+          "artist": "Gdaal & Mahta",
+          "audioUrl": "https://elbtzqqawsxlrrgbkdyf.supabase.co/storage/v1/object/public/mg27-music/Sepideh/Gdaal%20%26%20Mahta%20-%20Maahrokh.mp3"
         },
         {
-          "title": "Montazer boodan",
+          "title": "Montazer Boodan",
           "artist": "Zedbazi",
           "audioUrl": ""
         },
         {
           "title": "Panjereh",
           "artist": "Moein",
-          "audioUrl": ""
+          "audioUrl": "https://elbtzqqawsxlrrgbkdyf.supabase.co/storage/v1/object/public/mg27-music/Sepideh/01%20Panjereh.mp3"
         },
         {
           "title": "Soghati",
           "artist": "Hayedeh",
-          "audioUrl": ""
+          "audioUrl": "https://elbtzqqawsxlrrgbkdyf.supabase.co/storage/v1/object/public/mg27-music/Sepideh/6.Soghati.mp3"
+        },
+        {
+          "title": "Khooneye Man (second file)",
+          "artist": "Artist not confirmed",
+          "audioUrl": "https://elbtzqqawsxlrrgbkdyf.supabase.co/storage/v1/object/public/mg27-music/Sepideh/Khooneye%20man%20Arta.mp3"
         }
       ]
     },
@@ -243,9 +253,9 @@
       "name": "Rezvan",
       "tracks": [
         {
-          "title": "Lahzehe ha",
+          "title": "Lahzeha",
           "artist": "Moein",
-          "audioUrl": ""
+          "audioUrl": "https://elbtzqqawsxlrrgbkdyf.supabase.co/storage/v1/object/public/mg27-music/Rezvan/Moein%20-%20Lahzeha.mp3"
         }
       ]
     },
@@ -256,7 +266,7 @@
         {
           "title": "Iran",
           "artist": "Salar Aghili",
-          "audioUrl": ""
+          "audioUrl": "https://elbtzqqawsxlrrgbkdyf.supabase.co/storage/v1/object/public/mg27-music/Samin/Salar%20Aghili%20-%20Iran%20(320).mp3"
         }
       ]
     },
@@ -266,7 +276,7 @@
       "tracks": [
         {
           "title": "The Revenant Main Theme Atmospheric",
-          "artist": "",
+          "artist": "Ryuichi Sakamoto",
           "audioUrl": ""
         }
       ]
@@ -278,7 +288,7 @@
         {
           "title": "Jazireh",
           "artist": "Siavash Ghomeishi",
-          "audioUrl": ""
+          "audioUrl": "https://elbtzqqawsxlrrgbkdyf.supabase.co/storage/v1/object/public/mg27-music/Atefeh/Siavash%20Ghomayshi%20-%20Jazireh.mp3"
         }
       ]
     },
@@ -287,9 +297,9 @@
       "name": "Ali",
       "tracks": [
         {
-          "title": "Shayad agar bodi kenaram",
-          "artist": "Mahasti",
-          "audioUrl": ""
+          "title": "Kharchanghay Mordabi",
+          "artist": "Habib",
+          "audioUrl": "https://elbtzqqawsxlrrgbkdyf.supabase.co/storage/v1/object/public/mg27-music/Ali/habib_kharchanghay_mordabi.mp3"
         }
       ]
     }
